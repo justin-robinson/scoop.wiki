@@ -1,3 +1,25 @@
+# Database
+Create scoop folder in project root ( beside vendor folder )
+```
+mkdir -p scoop/classes
+mkdir -p scoop/configs
+```
+Setup db connection paramters
+
+`touch scoop/configs/db.php`
+```php
+<?php
+
+return [
+    'host'     => 'jor.pw',
+    'database' => '',
+    'user'     => 'scoop',
+    'password' => '',
+    'port'     => '3306',
+];
+```
+
+# Framework
 Customize your setup by creating a `./scoop/custom.php`
 ```php
 <?php
