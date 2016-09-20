@@ -1,10 +1,10 @@
 # Database
-Create scoop folder in project root ( beside vendor folder )
+Create scoop folder in shared_classpath_parent_directory
 ```
 mkdir -p scoop/classes
 mkdir -p scoop/configs
 ```
-Setup db connection paramters
+Setup db connection parameters
 
 `touch scoop/configs/db.php`
 ```php
