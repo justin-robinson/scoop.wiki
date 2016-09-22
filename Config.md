@@ -19,6 +19,8 @@ return [
 ];
 ```
 
+After that is setup you can generate your [[DB Models|db-models]]
+
 # Framework
 Customize your setup by creating a `scoop/custom.php`
 ```php
