@@ -20,7 +20,7 @@ return [
 ```
 
 # Framework
-Customize your setup by creating a `./scoop/custom.php`
+Customize your setup by creating a `scoop/custom.php`
 ```php
 <?php
 
