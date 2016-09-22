@@ -1,0 +1,1 @@
+`\Scoop\Database\Model\Generic`
