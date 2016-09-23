@@ -1,4 +1,4 @@
-Scoop has its own library just for generating php files. Crazy right.
+Scoop has its own library just for generating php files. Crazy right?
 
 `\Scoop\ClassGen\ClassGenGenerator` is your gateway to all things. It integrates a few things for you.
 
