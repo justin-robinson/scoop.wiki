@@ -4,4 +4,6 @@
 
 [[DB Models|db-models]]
 
+[[Events|events]]
+
 [[Bootstrap|bootstrap]]
