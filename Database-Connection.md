@@ -25,6 +25,9 @@ $rows = \Scoop\Database\Model\Generic::query(
 
 By default Scoop uses the db connection defined in the configs, so creating and passing a connection is only necessary if you use more than one database connection in your application.
 
+## Transactions
+Scoop does all of its sql work transactionally so it can rollback any changes on sql error. It will also throw `\Scoop\Exception\Database\Mysql` error when a transaction fails. This will bubble up the call stack for you to handle as you please.
+
 ## Caching
 Scoop uses mysqli for its efficient memory usage, however, it does not do client side sql statement preparation so each connection will self manage a cache of prepared sql statements.
 
