@@ -1,6 +1,7 @@
 Creating custom events for an object is easy with `\Scoop\EventPool`
 
-```
+```php
+<?php
 $eventPool = new \Scoop\EventPool();
 
 $eventPool->on('something', function () { echo 0; } );
