@@ -116,7 +116,7 @@ $array = $rows->to_array();
 ```
 
 ## Query Buffer
-If you are doing a mass number of insertions take advantage of the query buffer. It will save up multiple insertions and send them all at once
+If you are doing a mass number of insertions take advantage of the query buffer. It will save up multiple insertions and send them all at once. It also takes advantage of the [[EventPool|events]] library
 
 ```php
 // Mass sql insertions with a query buffer
