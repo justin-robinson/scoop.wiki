@@ -13,3 +13,5 @@
 [[Bootstrap|bootstrap]]
 
 [[Testing|testing]]
+
+[[Class Generator|class-generator]]
