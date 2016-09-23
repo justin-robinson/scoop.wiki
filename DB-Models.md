@@ -40,6 +40,18 @@ $model->delete();
 // failed lookups will return FALSE
 $model = \DB\YourSchema\YourTable::fetch_by_id($valueOfPrimaryKey);
 
+// create a new model from an array
+$data = ['yourColumn' => 'blahhh'];
+$model = new \DB\YourSchema\YourTable($data);
+
+// some values (like datetimes) need to be raw unescaped sql
+$model->createdAt = new \Scoop\Database\Literal('NOW()');
+// or
+$model->set_literal('createdAt', 'NOW()');
+
+// createdAt will be use the mysql keyword NOW() as its value
+$model->save();
+
 ```
 
 ## Rows Collection
