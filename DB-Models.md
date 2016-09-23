@@ -70,3 +70,37 @@ foreach ( $rows as $row ) {
     $row->save();
 }
 ```
+
+Multiple ways to access a row
+```php
+<?php
+
+$rows = \DB\YourSchema\YourTable::fetch_where('column = ?', ['value']);
+
+$row = $rows[0];
+$row = $rows->get(0);
+$row = $rows->first();
+$row = $rows->last();
+
+/**
+ * HELPERS
+ */
+
+// O(1) implementation to get total number of rows
+$rows->get_num_rows();
+
+// special function to determine last row
+foreach ( $rows as $row ) {
+    // some processing stuff
+    
+    if ( $rows->is_last_row() ) {
+        // some special action on the last item
+    }
+}
+
+
+// you can json encode the rows
+$json = json_encode($rows)
+
+// convert rows to an array
+$array = $rows->to_array();
