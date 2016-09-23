@@ -114,3 +114,35 @@ Convert to array
 ```php
 $array = $rows->to_array();
 ```
+
+## Query Buffer
+If you are doing a mass number of insertions take advantage of the query buffer. It will save up multiple insertions and send them all at once
+
+```php
+// Mass sql insertions with a query buffer
+$maxSize = 1000;
+$buffer = new Buffer($maxSize, \DB\YourSchema\YourTable::class);
+
+// converts the insert to insert ignore
+$buffer->set_insert_ignore();
+
+// have a callback fired every time the buffer flushes to the db
+$buffer->on_flush(function() {
+    // echo a progress dot
+    echo '.';
+});
+
+// insert 2001 models into the buffer
+// it will flush every 1000 inserts
+foreach ( range(0,2001) as $i ) {
+
+    // new model to be inserted
+    $model = new \DB\YourSchema\YourTable(['name' => $i]);
+
+    // give model to the buffer
+    $buffer->insert($model);
+}
+
+// flush any remaining models in the buffer, in this case it's 1 left over
+$buffer->flush();
+```
