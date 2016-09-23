@@ -6,6 +6,8 @@
 
 [[DB Models|db-models]]
 
+[[Database Connection|database-connection]]
+
 [[Events|events]]
 
 [[Bootstrap|bootstrap]]
