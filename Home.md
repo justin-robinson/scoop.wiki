@@ -1,3 +1,5 @@
+[[Installation|installation]]
+
 [[Config|config]]
 
 [[CLI Usage|cli-usage]]
