@@ -23,6 +23,38 @@ $models = \DB\YourSchema\YourTable::fetch_where('name = ?', ['some name']);
 $models = \DB\YourSchema\YourTable::fetch_all();
 
 // some methods return just a single model instead of a collection
-$model = \DB\YourSchema\YourTable::fetch_by_id($valueOfPrimaryKey);
 $model = \DB\YourSchema\YourTable::fetch_one_where('name = ?', ['some name']);
+
+$valueOfPrimaryKey = 1;
+$model = \DB\YourSchema\YourTable::fetch_by_id($valueOfPrimaryKey);
+
+// all column values can be set like a normal property
+$model->yourColumnName = 'new Value';
+
+// saving and updating are done the same way
+$model->save();
+
+// deleting is just as easy
+$model->delete();
+
+// failed lookups will return FALSE
+$model = \DB\YourSchema\YourTable::fetch_by_id($valueOfPrimaryKey);
+
+```
+
+## Rows Collection
+`Scoop\Database\Rows` is a container for `\Scoop\Database\Model\Generic` objects and all generated models. It's a storage object that uses a basic array for storage and therefore can be used as an array.
+
+```php
+$rows = \DB\YourSchema\YourTable::fetch_where('column = ?', ['value']);
+
+foreach ( $rows as $row ) {
+
+    // dynamic getters and setters for column values
+    $row->column = 'new value';
+    echo $row->column;
+
+    // easy save ( this will actually do an update because we loaded this row from the database ) 
+    $row->save();
+}
 ```
