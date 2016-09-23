@@ -81,15 +81,21 @@ $row = $rows[0];
 $row = $rows->get(0);
 $row = $rows->first();
 $row = $rows->last();
+```
 
-/**
- * HELPERS
- */
+Add a row
+```php
+$rows->add_row(new \Scoop\Database\Model\Generic());
+```
 
+Get number of rows
+```php
 // O(1) implementation to get total number of rows
 $rows->get_num_rows();
+```
 
-// special function to determine last row
+Special function to determine last row
+```php
 foreach ( $rows as $row ) {
     // some processing stuff
     
@@ -97,10 +103,14 @@ foreach ( $rows as $row ) {
         // some special action on the last item
     }
 }
+```
 
-
-// you can json encode the rows
+Json encoding
+```php
 $json = json_encode($rows)
+```
 
-// convert rows to an array
+Convert to array
+```php
 $array = $rows->to_array();
+```
