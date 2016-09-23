@@ -17,7 +17,10 @@ You can now pass this new connection to a `\Scoop\Database\Model\Generic::query(
 ```php
 <?php
 $queryParams = [];
-$rows = \Scoop\Database\Connection::query('select * from yourTable', $queryParams, $connection);
+$rows = \Scoop\Database\Connection::query(
+    'select * from yourTable',
+    $queryParams,
+    $connection);
 ```
 
 By default Scoop uses the db connection defined in the configs, so creating and passing a connection is only necessary if you use more than one database connection in your application.
