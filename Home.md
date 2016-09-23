@@ -2,4 +2,4 @@
 
 [[DB Models|db-models]]
 
-[[How it works|how-it-works]]
+[[Bootstrap|bootstrap]]
