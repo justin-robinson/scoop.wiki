@@ -17,7 +17,7 @@ You can now pass this new connection to a `\Scoop\Database\Model\Generic::query(
 ```php
 <?php
 $queryParams = [];
-$rows = \Scoop\Database\Connection::query(
+$rows = \Scoop\Database\Model\Generic::query(
     'select * from yourTable',
     $queryParams,
     $connection);
