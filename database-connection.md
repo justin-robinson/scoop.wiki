@@ -28,6 +28,7 @@ Scoop uses mysqli for its efficient memory usage, however, it does not do client
 ## Debugging
 You can have scoop log all of its queries and query parameters in memory by running
 ```php
+<?php
 
 \Scoop\Database\Model\Generic::connect();
 \Scoop\Database\Model\Generic::$connection->set_logging_enabled(true);
