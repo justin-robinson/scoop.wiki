@@ -54,6 +54,8 @@ $model->save();
 
 ```
 
+#### NOTE: If your model implements a `presave()` function, it will be called first during a `save()`. There is no return value used for this function but you can throw an exception to hault saving if you detect an error with your data
+
 ## Rows Collection
 `Scoop\Database\Rows` is a container for `\Scoop\Database\Model\Generic` objects and all generated models. It's a storage object that uses a basic array for storage and therefore can be used as an array.
 
