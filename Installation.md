@@ -2,7 +2,7 @@ Require via composer
 ```json
 {
   "require": {
-    "justin-robinson/scoop": "*",
+    "justin-robinson/scoop": "dev-master",
   }
 }
 ```
